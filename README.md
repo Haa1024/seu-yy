@@ -61,6 +61,10 @@ seu-yy/
 
 
 
+## 许可证
+
+本项目使用 GNU General Public License v3.0 许可证。详情请参阅 [LICENSE](LICENSE) 文件。
+
 ---
 
 **注**：本扩展仅适用于东南大学吴健雄学院的导师交流预约系统。
