@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "导师交流预约助手",
+  "version": "1.0",
+  "description": "东南大学吴健雄学院导师交流自动预约工具",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://jxsy.seu.edu.cn/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "预约助手"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://jxsy.seu.edu.cn/wjx/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
